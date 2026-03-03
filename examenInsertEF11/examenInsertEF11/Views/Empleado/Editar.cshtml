@@ -1,0 +1,36 @@
+﻿@model examenInsertEF11.ViewModel.EmpleadoVM
+
+@{
+    ViewData["Title"] = "Gestión de Empleados";
+}
+
+<div class="m-2">
+    <div class="card">
+        <div class="card-header">
+            <h2 class="fw-bold">Formulario Empleados</h2>
+        </div>
+        <div class="card-body ">
+            <form asp-action="Editar" method="post">
+                <input type="hidden" asp-for="EmpleadoModelReference.IdEmpleado" />
+                <input type="hidden" asp-for="EmpleadoModelReference.Activo" />
+                <div class="m-2">
+                    <label>Nombre Empleado: </label>
+                    <input asp-for="EmpleadoModelReference.NombreEmpleado" required />
+                </div>
+                <div class="m-2 d-flex align-items-center">
+                    <label class="me-2">Departamento: </label>
+                    <select class="form-select w-auto" asp-for="EmpleadoModelReference.IdDepartamento"
+                            asp-items="@(new SelectList(Model.ListaDepartamentos, "IdDepartamento", "NombreDepartamento"))" required>
+                        <option value="">--Selecciona un Departamento</option>
+                    </select>
+                </div>
+                <div>
+                    <button type="submit" class="btn btn-outline-success">
+                        Editar
+                    </button>
+                    <a asp-action="Index" class="btn btn-outline-danger">Cancelar</a>
+                </div>
+            </form>
+        </div>
+    </div>
+</div>
