@@ -85,7 +85,7 @@
                                 <div class="d-flex gap-2">
                                     <form asp-action="Estado" method="post">
                                         <input type="hidden" name="idEmp" value="@emp.IdEmpleado" />
-                                        <button type="submit" class="btn @(emp.Activo == true ? "btn-outline-warning" : "btn-outline-success") btn">
+                                        <button type="submit" class="btn @(emp.Activo == true ? "btn-outline-warning" : "btn-outline-success")">
                                             @(emp.Activo == true ? "Desactivar" : "Activar")
                                         </button>
                                     </form>

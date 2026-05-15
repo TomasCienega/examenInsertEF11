@@ -3,16 +3,16 @@
   "WorkspaceRootPath": "C:\\Users\\tomas\\Downloads\\EjerciciosDeProgramacion\\examenInsertEF11\\examenInsertEF11\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{C8E0A0C7-89CB-49DD-86D9-A91F05A6EAC1}|examenInsertEF11\\examenInsertEF11.csproj|c:\\users\\tomas\\downloads\\ejerciciosdeprogramacion\\exameninsertef11\\exameninsertef11\\exameninsertef11\\views\\empleado\\editar.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C8E0A0C7-89CB-49DD-86D9-A91F05A6EAC1}|examenInsertEF11\\examenInsertEF11.csproj|solutionrelative:exameninsertef11\\views\\empleado\\editar.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{C8E0A0C7-89CB-49DD-86D9-A91F05A6EAC1}|examenInsertEF11\\examenInsertEF11.csproj|c:\\users\\tomas\\downloads\\ejerciciosdeprogramacion\\exameninsertef11\\exameninsertef11\\exameninsertef11\\views\\empleado\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{C8E0A0C7-89CB-49DD-86D9-A91F05A6EAC1}|examenInsertEF11\\examenInsertEF11.csproj|solutionrelative:exameninsertef11\\views\\empleado\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{C8E0A0C7-89CB-49DD-86D9-A91F05A6EAC1}|examenInsertEF11\\examenInsertEF11.csproj|c:\\users\\tomas\\downloads\\ejerciciosdeprogramacion\\exameninsertef11\\exameninsertef11\\exameninsertef11\\controllers\\empleadocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{C8E0A0C7-89CB-49DD-86D9-A91F05A6EAC1}|examenInsertEF11\\examenInsertEF11.csproj|solutionrelative:exameninsertef11\\controllers\\empleadocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{C8E0A0C7-89CB-49DD-86D9-A91F05A6EAC1}|examenInsertEF11\\examenInsertEF11.csproj|c:\\users\\tomas\\downloads\\ejerciciosdeprogramacion\\exameninsertef11\\exameninsertef11\\exameninsertef11\\views\\empleado\\editar.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{C8E0A0C7-89CB-49DD-86D9-A91F05A6EAC1}|examenInsertEF11\\examenInsertEF11.csproj|solutionrelative:exameninsertef11\\views\\empleado\\editar.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{C8E0A0C7-89CB-49DD-86D9-A91F05A6EAC1}|examenInsertEF11\\examenInsertEF11.csproj|c:\\users\\tomas\\downloads\\ejerciciosdeprogramacion\\exameninsertef11\\exameninsertef11\\exameninsertef11\\models\\empleado.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -42,11 +42,11 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 2,
+          "SelectedChildIndex": 0,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 0,
               "Title": "Editar.cshtml",
               "DocumentMoniker": "C:\\Users\\tomas\\Downloads\\EjerciciosDeProgramacion\\examenInsertEF11\\examenInsertEF11\\examenInsertEF11\\Views\\Empleado\\Editar.cshtml",
               "RelativeDocumentMoniker": "examenInsertEF11\\Views\\Empleado\\Editar.cshtml",
@@ -67,18 +67,17 @@
               "RelativeToolTip": "examenInsertEF11\\Models\\Empleado.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-03T00:41:32.008Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-03-03T00:41:32.008Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 1,
               "Title": "Index.cshtml",
               "DocumentMoniker": "C:\\Users\\tomas\\Downloads\\EjerciciosDeProgramacion\\examenInsertEF11\\examenInsertEF11\\examenInsertEF11\\Views\\Empleado\\Index.cshtml",
               "RelativeDocumentMoniker": "examenInsertEF11\\Views\\Empleado\\Index.cshtml",
               "ToolTip": "C:\\Users\\tomas\\Downloads\\EjerciciosDeProgramacion\\examenInsertEF11\\examenInsertEF11\\examenInsertEF11\\Views\\Empleado\\Index.cshtml",
               "RelativeToolTip": "examenInsertEF11\\Views\\Empleado\\Index.cshtml",
-              "ViewState": "AgIAAE4AAAAAAAAAAAAAABQAAAAxAAAAAAAAAA==",
+              "ViewState": "AgIAAE4AAAAAAAAAAAAAAAYAAAAXAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
               "WhenOpened": "2026-03-03T00:18:44.775Z",
               "EditorCaption": ""
@@ -93,12 +92,11 @@
               "RelativeToolTip": "examenInsertEF11\\Models\\Departamento.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAoAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-02T23:24:57.629Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-03-02T23:24:57.629Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 2,
               "Title": "EmpleadoController.cs",
               "DocumentMoniker": "C:\\Users\\tomas\\Downloads\\EjerciciosDeProgramacion\\examenInsertEF11\\examenInsertEF11\\examenInsertEF11\\Controllers\\EmpleadoController.cs",
               "RelativeDocumentMoniker": "examenInsertEF11\\Controllers\\EmpleadoController.cs",
@@ -119,8 +117,7 @@
               "RelativeToolTip": "examenInsertEF11\\ViewModel\\EmpleadoVM.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAABLAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-02T23:21:18.641Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-03-02T23:21:18.641Z"
             },
             {
               "$type": "Document",
@@ -132,8 +129,7 @@
               "RelativeToolTip": "examenInsertEF11\\Program.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAAAiAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-02T23:18:36.188Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-03-02T23:18:36.188Z"
             },
             {
               "$type": "Document",
@@ -145,8 +141,7 @@
               "RelativeToolTip": "examenInsertEF11\\appsettings.json",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAOAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2026-03-02T23:18:35.205Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-03-02T23:18:35.205Z"
             }
           ]
         }
